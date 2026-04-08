@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="25dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/mainTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Currency Converter"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginBottom="35dp"/>
+
+    <EditText
+        android:id="@+id/userInputAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter amount in INR"
+        android:inputType="numberDecimal"
+        android:padding="12dp"
+        android:layout_marginBottom="15dp"/>
+
+    <Spinner
+        android:id="@+id/currencySelector"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Convert"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/finalResultView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Result: --"
+        android:textSize="20sp"
+        android:layout_marginTop="30dp"
+        android:textColor="#D32F2F"/>
+
+    <Button
+        android:id="@+id/btnThemeSwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Switch Theme"
+        android:layout_marginTop="50dp"
+        style="@style/Widget.AppCompat.Button.Borderless"/>
+
+</LinearLayout>
